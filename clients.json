@@ -10,7 +10,7 @@
       "message": "Something went wrong, contact developer."
     },
     "one-touch": {
-      "enabled": false,
+      "enabled": true,
       "name": "One Touch",
       "message": "Something went wrong, contact developer."
     }
