@@ -1,0 +1,18 @@
+{
+  "clients": {
+    "acme-corp": {
+      "enabled": true,
+      "name": "Acme Corp"
+    },
+    "beta-traders": {
+      "enabled": false,
+      "name": "Beta Traders",
+      "message": "Something went wrong, contact developer."
+    },
+    "one-touch": {
+      "enabled": false,
+      "name": "One Touch",
+      "message": "Something went wrong, contact developer."
+    }
+  }
+}
